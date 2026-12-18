@@ -1,0 +1,1 @@
+test - added - to STAHGING area when run git add <file>
