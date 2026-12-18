@@ -1,1 +1,5 @@
 test - added - to STAHGING area when run git add <file>
+
+COmpare first staging area files with working directory
+
+ABCDE- ###################################
