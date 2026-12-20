@@ -17,6 +17,8 @@ Now I want to make it tasty
 
 Add spices
 
+Add Turmenric 
+
 Brinjal Curry
 
 1 Brinjal
