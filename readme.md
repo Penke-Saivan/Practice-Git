@@ -8,3 +8,7 @@ Chicken Curry
 Preocess- Oil + Onions + Salt and Chilli Powder + Chicken
 
 Brinjal Curry
+1 Brinjal
+2 Oil
+3 Onions
+4 Salt and Chilli Powder
