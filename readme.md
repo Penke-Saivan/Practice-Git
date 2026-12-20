@@ -13,6 +13,8 @@ Chicken Curry
 
 Preocess- Oil + Onions + Salt and Chilli Powder + Chicken
 
+Now I want to make it tasty
+
 Brinjal Curry
 
 1 Brinjal
@@ -29,4 +31,7 @@ Preocess- Oil + Onions + Salt and Chilli Powder + Brinjal
 FOrmat corrected
 
 Corrections done
+
+
+
 
