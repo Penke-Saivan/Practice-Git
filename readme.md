@@ -6,3 +6,5 @@ Chicken Curry
 3 Onions
 4 Salt and Chilli Powder
 Preocess- Oil + Onions + Salt and Chilli Powder + Chicken
+
+Brinjal Curry
