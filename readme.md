@@ -8,3 +8,5 @@ Chicken Curry
 Preocess- Oil + Onions + Salt and Chilli Powder + Chicken
 
 Now I want to make it tasty
+
+so add spices + turmeric + corainader powder
