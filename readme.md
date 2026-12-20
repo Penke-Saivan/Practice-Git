@@ -1,4 +1,7 @@
 Recipes- Adding
 
 Chicken Curry
-
+1 Chicken
+2 Oil
+3 Onions
+4 Salt and Chilli Powder
