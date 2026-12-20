@@ -15,6 +15,8 @@ Preocess- Oil + Onions + Salt and Chilli Powder + Chicken
 
 Now I want to make it tasty
 
+Add spices
+
 Brinjal Curry
 
 1 Brinjal
