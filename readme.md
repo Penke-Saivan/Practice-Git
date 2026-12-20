@@ -14,3 +14,5 @@ Brinjal Curry
 4 Salt and Chilli Powder
 
 Preocess- Oil + Onions + Salt and Chilli Powder + Brinjal
+
+FOrmat
