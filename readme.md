@@ -1,6 +1,6 @@
 Recipes- Adding
 
-#Chicken Curry
+Chicken Curry
 
 1 Chicken
 
@@ -13,7 +13,7 @@ Recipes- Adding
 
 Preocess- Oil + Onions + Salt and Chilli Powder + Chicken
 
-#Brinjal Curry
+Brinjal Curry
 
 1 Brinjal
 
@@ -27,4 +27,6 @@ Preocess- Oil + Onions + Salt and Chilli Powder + Chicken
 Preocess- Oil + Onions + Salt and Chilli Powder + Brinjal
 
 FOrmat corrected
+
+Corrections done
 
