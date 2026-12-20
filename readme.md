@@ -12,3 +12,5 @@ Brinjal Curry
 2 Oil
 3 Onions
 4 Salt and Chilli Powder
+
+Preocess- Oil + Onions + Salt and Chilli Powder + Brinjal
